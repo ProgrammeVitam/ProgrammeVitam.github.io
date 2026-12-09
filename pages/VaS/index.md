@@ -158,18 +158,17 @@ Dans le nouveau modèle qui entrera en vigueur en 2027, chaque utilisateur de Va
 Caractéristiques prises en compte pour établir le prix personnalisé : 
 - Pour les collectivités : taille de la population
 
-	- Pour les départements : 
+*-> Pour les départements :* 
 
 |Taille de t-shirt|Nombre d’habitants|Nouveau forfait* (dès 2027)|
 |:---:|:---:|:----:|
-|XL|Plus de 1,5M||45k€|
+|XL|Plus de 1,5M|45k€|
 |L|Entre 1M et 1,5M|35k€|
 |M|Entre 500k et 1M|25k€|
 |S|Moins de 500k|15k€|
 
-*le forfait de base inclut 5 To pour les collectivités en catégorie S et M et 10 To d’archives versées. Au-delà, une tarification de 700€/To versé est ajoutée au forfait de base.  
-
-	- Pour les communes et EPCI : 
+*le forfait de base inclut 5 To pour les collectivités en catégorie S et M et 10 To d’archives versées. Au-delà, une tarification de 700€/To versé est ajoutée au forfait de base.<br><br> 
+*-> Pour les communes et EPCI :*
 
 |Taille de t-shirt|Nombre d’habitants|Nouveau forfait* (dès 2027)|
 |:---:|:---:|:----:|

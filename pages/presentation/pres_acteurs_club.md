@@ -75,7 +75,7 @@ Les membres du Club utilisateurs désignent en leur sein un représentant qui pa
 * Agence nationale de traitement automatisé des infractions (ANTAI)
 * Agence nationale pour la gestion des déchets radioactifs (ANDRA)
 * Agence de Services et de Paiement (ASP)
-* Agglomération du BOcage bressuirais
+* Agglomération du Bocage bressuirais
 * Aix Marseille Provence métropole
 * Aix Marseille université
 * Akompano
