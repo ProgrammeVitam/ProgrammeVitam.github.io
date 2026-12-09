@@ -168,6 +168,7 @@ Caractéristiques prises en compte pour établir le prix personnalisé :
 |S|Moins de 500k|15k€|
 
 *le forfait de base inclut 5 To pour les collectivités en catégorie S et M et 10 To d’archives versées. Au-delà, une tarification de 700€/To versé est ajoutée au forfait de base.<br><br> 
+
 *-> Pour les communes et EPCI :*
 
 |Taille de t-shirt|Nombre d’habitants|Nouveau forfait* (dès 2027)|
@@ -179,7 +180,7 @@ Caractéristiques prises en compte pour établir le prix personnalisé :
 
 *le forfait de base inclut 5 To pour les collectivités en catégorie S et M et 10 To d’archives versées. Au-delà, une tarification de 700€/To versé est ajoutée au forfait de base.  
 
-- Pour les opérateurs : capacité budgétaire, besoins d’archivage et projet d’usage de VaS
+*-> Pour les opérateurs : capacité budgétaire, besoins d’archivage et projet d’usage de VaS*
 
 Le nouveau modèle de tarification pour les opérateurs utilisateurs de VaS repose sur un tarif personnalisé sur la base de différents critères combinés (capacité budgétaire, besoins d’archivage, usage prévu de VaS).
 
